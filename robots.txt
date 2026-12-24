@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lenoln-gif.github.io/lenoln/sitemap.xml
